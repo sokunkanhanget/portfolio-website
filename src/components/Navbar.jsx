@@ -9,7 +9,7 @@ const links = [
   { label: 'Experiences', href: '#experiences' },
   { label: 'Achievements', href: '#achievements' },
   { label: 'Activities', href: '#activities' },
-  { label: 'About Me', href: '#about' },
+  { label: 'Contact Me', href: '#contact' },
 ];
 
 export default function Navbar() {

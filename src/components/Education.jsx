@@ -29,7 +29,7 @@ export default function Education() {
       <div className="grid gap-3.5">
         {education.map((item) => (
           <article
-            className={`min-h-[90px] rounded-r-xl border-l-[5px] bg-[#fffaf1] px-6 py-5 sm:px-8 ${item.accent}`}
+            className={`min-h-[90px] rounded-r-xl border-l-[5px] bg-[#fffaf1] px-6 py-5 motion-safe:transition-[transform,box-shadow] motion-safe:duration-300 motion-safe:hover:-translate-y-1 motion-safe:hover:shadow-md sm:px-8 ${item.accent}`}
             key={item.institution}
           >
             <h3 className="text-base font-semibold sm:text-lg">

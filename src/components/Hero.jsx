@@ -7,7 +7,7 @@ export default function Hero() {
       className="grid flex-1 items-center gap-10 border-b border-[#dfc9a8] py-12 md:grid-cols-[minmax(0,1.55fr)_minmax(260px,0.9fr)] md:gap-12 md:py-7 lg:gap-20"
       id="home"
     >
-      <div className="max-w-2xl">
+      <div className="max-w-2xl animate-rise-in">
         <h1
           className="font-serif text-4xl font-medium leading-tight tracking-tight sm:text-5xl lg:text-6xl"
           id="hero-title"
@@ -42,7 +42,7 @@ export default function Hero() {
 
       <img
         alt="Sokunkanha NGET"
-        className="mx-auto aspect-[315/450] w-full max-w-[315px] object-cover object-center md:mx-0 md:justify-self-end"
+        className="mx-auto aspect-[315/450] w-full max-w-[315px] animate-rise-in-delayed object-cover object-center md:mx-0 md:justify-self-end"
         src={profileImage}
       />
     </section>
