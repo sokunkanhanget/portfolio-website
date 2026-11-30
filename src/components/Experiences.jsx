@@ -1,11 +1,11 @@
 const experiences = [
   {
     role: 'Web Designer/Developer',
-    organization: 'Next-Gen Engagement Program - IDT',
+    organization: 'Next-Gen Engagement Program',
     period: 'February 2026 – October 2026',
     description:
-      'Developed a registration system, website, and admin dashboard for merchandise management.',
-    accent: 'border-l-[#c85d3a]',
+      'I kept the program website useful and up to date by adding, updating, and organizing content to improve its functionality and user experience. I also designed registration forms and links for students, sponsors, and partners, built a merchandise registration system and admin dashboard, and created a chatbot interface where project builders can ask questions or make requests.',
+    accent: 'border-l-[#e4936f]',
   },
 ];
 
@@ -13,7 +13,7 @@ export default function Experiences() {
   return (
     <section
       aria-labelledby="experiences-title"
-      className="scroll-mt-20 border-b border-[#dfc9a8] py-6 sm:py-7"
+      className="scroll-mt-20 border-b border-[#40362e] py-6 sm:py-7"
       id="experiences"
     >
       <h2
@@ -23,18 +23,22 @@ export default function Experiences() {
         Experiences
       </h2>
 
-      <div className="grid gap-3.5">
+      <div className="grid gap-4">
         {experiences.map((experience) => (
           <article
-            className={`rounded-r-xl border-l-[5px] bg-[#fffaf1] px-6 py-4 motion-safe:transition-[transform,box-shadow] motion-safe:duration-300 motion-safe:hover:-translate-y-1 motion-safe:hover:shadow-md sm:px-7 ${experience.accent}`}
+            className={`rounded-xl border-l-[5px] bg-[#25211e] p-6 motion-safe:transition-[transform,box-shadow] motion-safe:duration-300 motion-safe:hover:-translate-y-1 motion-safe:hover:shadow-md sm:p-8 ${experience.accent}`}
             key={experience.role}
           >
-            <h3 className="font-semibold">{experience.role}</h3>
-            <p className="mt-1 text-sm font-medium text-[#bd5434]">
+            <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+              <h3 className="font-serif text-xl font-semibold tracking-tight">
+                {experience.role}
+              </h3>
+              <p className="text-xs text-[#c1b2a1]">{experience.period}</p>
+            </div>
+            <p className="mt-2 text-sm font-medium text-[#e4936f]">
               {experience.organization}
             </p>
-            <p className="mt-1 text-xs text-[#725d4b]">{experience.period}</p>
-            <p className="mt-1.5 text-xs leading-relaxed text-[#725d4b]">
+            <p className="mt-4 max-w-3xl text-sm leading-relaxed text-[#c1b2a1]">
               {experience.description}
             </p>
           </article>

@@ -28,7 +28,7 @@ export default function Achievements() {
   return (
     <section
       aria-labelledby="achievements-title"
-      className="scroll-mt-20 border-b border-[#dfc9a8] py-6 sm:py-7"
+      className="scroll-mt-20 border-b border-[#40362e] py-6 sm:py-7"
       id="achievements"
     >
       <h2
@@ -41,24 +41,24 @@ export default function Achievements() {
       <div className="grid gap-3.5 md:grid-cols-2 md:gap-4">
         {achievements.map((achievement) => (
           <article
-            className="flex gap-3 rounded-xl bg-[#fffaf1] p-4 motion-safe:transition-[transform,box-shadow] motion-safe:duration-300 motion-safe:hover:-translate-y-1 motion-safe:hover:shadow-md sm:gap-4 sm:p-5"
+            className="flex gap-3 rounded-xl bg-[#25211e] p-4 motion-safe:transition-[transform,box-shadow] motion-safe:duration-300 motion-safe:hover:-translate-y-1 motion-safe:hover:shadow-md sm:gap-4 sm:p-5"
             key={achievement.title}
           >
             <span
               aria-hidden="true"
-              className="flex size-9 shrink-0 items-center justify-center rounded-full bg-[#f5e5d4] text-lg"
+              className="flex size-9 shrink-0 items-center justify-center rounded-full bg-[#483528] text-lg"
             >
               <achievement.icon
-                className="size-4 text-[#bd5434]"
+                className="size-4 text-[#f0a27c]"
                 strokeWidth={1.8}
               />
             </span>
             <div>
               <h3 className="text-sm font-semibold">{achievement.title}</h3>
-              <p className="mt-1 text-xs text-[#725d4b]">
+              <p className="mt-1 text-xs text-[#c1b2a1]">
                 {achievement.organization}
               </p>
-              <p className="mt-1.5 text-xs leading-relaxed text-[#725d4b]">
+              <p className="mt-1.5 text-xs leading-relaxed text-[#c1b2a1]">
                 {achievement.description}
               </p>
             </div>

@@ -27,7 +27,7 @@ export default function Projects() {
   return (
     <section
       aria-labelledby="projects-title"
-      className="scroll-mt-20 border-b border-[#dfc9a8] py-6 sm:py-7"
+      className="scroll-mt-20 border-b border-[#40362e] py-6 sm:py-7"
       id="projects"
     >
       <h2
@@ -40,19 +40,19 @@ export default function Projects() {
       <div className="grid items-stretch gap-5 md:grid-cols-2 lg:grid-cols-3">
         {projects.map((project) => (
           <article
-            className="overflow-hidden rounded-xl bg-[#fffaf1] motion-safe:transition-[transform,box-shadow] motion-safe:duration-300 motion-safe:hover:-translate-y-1 motion-safe:hover:shadow-md"
+            className="overflow-hidden rounded-xl bg-[#25211e] motion-safe:transition-[transform,box-shadow] motion-safe:duration-300 motion-safe:hover:-translate-y-1 motion-safe:hover:shadow-md"
             key={project.name}
           >
-            <div className="flex h-36 items-center justify-center bg-[#eee5d8] p-5">
+            <div className="flex h-36 items-center justify-center bg-[#302923] p-5">
               <img
                 alt={`${project.name} logo`}
-                className="max-h-full max-w-[75%] object-contain mix-blend-multiply"
+                className="max-h-full max-w-[75%] object-contain brightness-150"
                 src={project.image}
               />
             </div>
             <div className="p-5">
               <h3 className="font-semibold">{project.name}</h3>
-              <p className="mt-1 text-sm leading-relaxed text-[#725d4b]">
+              <p className="mt-1 text-sm leading-relaxed text-[#c1b2a1]">
                 {project.description}
               </p>
             </div>
