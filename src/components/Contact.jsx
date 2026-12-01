@@ -30,7 +30,7 @@ export default function Contact() {
         >
           Get In Touch
         </h2>
-        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#c1b2a1]">
+        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#d6d3d1]">
           I am always open to new opportunities, collaborations, and
           conversations.
           <br className="hidden sm:block" /> Feel free to reach out – I would
@@ -49,7 +49,7 @@ export default function Contact() {
               <span className="text-[10px] font-semibold uppercase tracking-wide text-[#e4936f]">
                 {link.label}
               </span>
-              <span className="mt-1 break-all text-xs leading-relaxed text-[#f3ece2]">
+              <span className="mt-1 break-all text-xs leading-relaxed text-[#f5f5f4]">
                 {link.value}
               </span>
             </a>

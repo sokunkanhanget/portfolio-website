@@ -54,14 +54,14 @@ export default function Navbar() {
 
       {menuOpen && (
         <div
-          className="absolute inset-x-0 top-full border-t border-[#453a31] bg-[#211d1a] px-6 py-4 shadow-lg md:hidden"
+          className="absolute inset-x-0 top-full bg-[#211d1a] px-6 py-4 shadow-lg md:hidden"
           id="mobile-navigation"
         >
           <div className="mx-auto flex max-w-7xl flex-col">
             {links.map((link) => (
               <a
                 key={link.href}
-                className="border-b border-[#453a31] py-3 font-medium last:border-b-0"
+                className="py-3 font-medium"
                 href={link.href}
                 onClick={() => setMenuOpen(false)}
               >

@@ -27,7 +27,7 @@ export default function Projects() {
   return (
     <section
       aria-labelledby="projects-title"
-      className="scroll-mt-20 border-b border-[#40362e] py-6 sm:py-7"
+      className="scroll-mt-20 py-6 sm:py-7"
       id="projects"
     >
       <h2
@@ -52,7 +52,7 @@ export default function Projects() {
             </div>
             <div className="p-5">
               <h3 className="font-semibold">{project.name}</h3>
-              <p className="mt-1 text-sm leading-relaxed text-[#c1b2a1]">
+              <p className="mt-1 text-sm leading-relaxed text-[#d6d3d1]">
                 {project.description}
               </p>
             </div>

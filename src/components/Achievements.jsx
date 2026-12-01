@@ -28,7 +28,7 @@ export default function Achievements() {
   return (
     <section
       aria-labelledby="achievements-title"
-      className="scroll-mt-20 border-b border-[#40362e] py-6 sm:py-7"
+      className="scroll-mt-20 py-6 sm:py-7"
       id="achievements"
     >
       <h2
@@ -55,10 +55,10 @@ export default function Achievements() {
             </span>
             <div>
               <h3 className="text-sm font-semibold">{achievement.title}</h3>
-              <p className="mt-1 text-xs text-[#c1b2a1]">
+              <p className="mt-1 text-xs text-[#d6d3d1]">
                 {achievement.organization}
               </p>
-              <p className="mt-1.5 text-xs leading-relaxed text-[#c1b2a1]">
+              <p className="mt-1.5 text-xs leading-relaxed text-[#d6d3d1]">
                 {achievement.description}
               </p>
             </div>

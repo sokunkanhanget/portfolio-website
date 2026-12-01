@@ -27,7 +27,7 @@ const skillSections = [
         skills: ['Git & GitHub', 'Figma (UI/UX)'],
       },
     ],
-    style: 'bg-[#483528] text-[#f3ece2]',
+    style: 'bg-[#483528] text-[#f5f5f4]',
   },
   {
     title: 'Soft Skills',
@@ -61,7 +61,7 @@ export default function Skills() {
   return (
     <section
       aria-labelledby="skills-title"
-      className="scroll-mt-20 border-b border-[#40362e] py-6 sm:py-7"
+      className="scroll-mt-20 py-6 sm:py-7"
       id="skills"
     >
       <h2
@@ -81,7 +81,7 @@ export default function Skills() {
               {section.categories.map((category) => (
                 <div className="grid gap-2" key={category.title || section.title}>
                   {category.title && (
-                    <h4 className="text-xs font-medium text-[#c1b2a1] sm:text-sm">
+                    <h4 className="text-xs font-medium text-[#d6d3d1] sm:text-sm">
                       {category.title}
                     </h4>
                   )}

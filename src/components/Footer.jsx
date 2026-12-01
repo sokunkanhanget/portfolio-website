@@ -12,7 +12,7 @@ const navigationLinks = [
 
 export default function Footer() {
   return (
-    <footer className="bg-[#100e0c] px-6 text-[#f3ece2] md:px-10">
+    <footer className="bg-[#100e0c] px-6 text-[#f5f5f4] md:px-10">
       <div className="mx-auto grid w-full max-w-6xl gap-10 py-8 sm:grid-cols-2 lg:grid-cols-[minmax(0,2fr)_minmax(120px,0.7fr)_minmax(120px,0.7fr)] lg:gap-16 lg:py-10">
         <div>
           <a
@@ -21,7 +21,7 @@ export default function Footer() {
           >
             Sokunkanha Nget
           </a>
-          <p className="mt-2 max-w-md text-sm leading-relaxed text-[#c1b2a1]">
+          <p className="mt-2 max-w-md text-sm leading-relaxed text-[#d6d3d1]">
             Thank you for taking the time to visit my portfolio. I am always
             interested in learning, exploring new ideas, and collaborating with
             others to build technology solutions. I look forward to connecting
@@ -55,7 +55,7 @@ export default function Footer() {
             {navigationLinks.map((link) => (
               <li key={link.href}>
                 <a
-                  className="text-sm text-[#c1b2a1] transition-colors hover:text-[#f3ece2]"
+                  className="text-sm text-[#d6d3d1] transition-colors hover:text-[#f5f5f4]"
                   href={link.href}
                 >
                   {link.label}
@@ -67,7 +67,7 @@ export default function Footer() {
 
         <div>
           <h2 className="mb-2 text-sm font-semibold">Connect</h2>
-          <ul className="grid gap-1.5 text-sm text-[#c1b2a1]">
+          <ul className="grid gap-1.5 text-sm text-[#d6d3d1]">
             <li>
               <a
                 className="transition-colors hover:text-white"
@@ -100,7 +100,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="mx-auto w-full max-w-6xl border-t border-[#453a31] py-3 text-[10px] text-[#a99b8c]">
+      <div className="mx-auto w-full max-w-6xl py-3 text-[10px] text-[#a8a29e]">
         © {new Date().getFullYear()} Sokunkanha Nget. All rights reserved.
       </div>
     </footer>

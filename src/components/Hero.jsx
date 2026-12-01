@@ -4,7 +4,7 @@ export default function Hero() {
   return (
     <section
       aria-labelledby="hero-title"
-      className="grid min-h-[calc(100svh-4rem)] flex-1 items-center gap-10 border-b border-[#40362e] py-12 md:grid-cols-[minmax(0,1.55fr)_minmax(260px,0.9fr)] md:gap-12 md:py-7 lg:gap-20"
+      className="grid min-h-[calc(100svh-4rem)] flex-1 items-center gap-10 py-12 md:grid-cols-[minmax(0,1.55fr)_minmax(260px,0.9fr)] md:gap-12 md:py-7 lg:gap-20"
       id="home"
     >
       <div className="max-w-2xl animate-rise-in">
@@ -17,7 +17,7 @@ export default function Hero() {
         <p className="mt-4 text-lg font-medium leading-relaxed text-[#f0a27c] sm:text-xl">
           Computer Science Student - Specializing in Software Engineering
         </p>
-        <p className="mt-5 max-w-xl text-base leading-[1.5] text-[#d4c8ba]">
+        <p className="mt-5 max-w-xl text-base leading-[1.5] text-[#d6d3d1]">
           I am a Computer Science student specializing in Software Engineering
           at CADT, and I love building useful web experiences. I learn by
           creating projects with others and sharing what I know through
@@ -32,7 +32,7 @@ export default function Hero() {
             View Projects
           </a>
           <a
-            className="inline-flex min-h-11 items-center justify-center rounded-md border-2 border-[#b78669] px-7 font-semibold text-[#f3ece2] transition-colors hover:bg-[#302923] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f0ad8e]"
+            className="inline-flex min-h-11 items-center justify-center rounded-md border-2 border-[#b78669] px-7 font-semibold text-[#f5f5f4] transition-colors hover:bg-[#302923] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f0ad8e]"
             href="#contact"
           >
             Contact Me

@@ -6,7 +6,7 @@ import Home from './pages/Home.jsx';
 function App() {
   return (
     <BrowserRouter>
-      <div className="flex min-h-screen flex-col bg-[#171513] text-[#f3ece2]">
+      <div className="flex min-h-screen flex-col bg-[#171513] text-[#f5f5f4]">
         <Navbar />
         <Routes>
           <Route path="/" element={<Home />} />

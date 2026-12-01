@@ -33,7 +33,7 @@ export default function Activities() {
   return (
     <section
       aria-labelledby="activities-title"
-      className="scroll-mt-20 border-b border-[#40362e] py-6 sm:py-7"
+      className="scroll-mt-20 py-6 sm:py-7"
       id="activities"
     >
       <h2
@@ -46,7 +46,7 @@ export default function Activities() {
       <div className="grid gap-3.5 md:grid-cols-2 lg:grid-cols-3">
         {activities.map((activity) => (
           <article
-            className="overflow-hidden rounded-b-xl border-t-4 border-[#e4936f] bg-[#25211e] p-4 motion-safe:transition-[transform,box-shadow] motion-safe:duration-300 motion-safe:hover:-translate-y-1 motion-safe:hover:shadow-md"
+            className="overflow-hidden rounded-xl bg-[#25211e] p-4 motion-safe:transition-[transform,box-shadow] motion-safe:duration-300 motion-safe:hover:-translate-y-1 motion-safe:hover:shadow-md"
             key={activity.title}
           >
             <h3 className="text-sm font-semibold leading-snug">
@@ -55,8 +55,8 @@ export default function Activities() {
             <p className="mt-1 text-xs font-medium text-[#e4936f]">
               {activity.role}
             </p>
-            <p className="mt-1 text-xs text-[#c1b2a1]">{activity.period}</p>
-            <p className="mt-3 text-xs leading-relaxed text-[#c1b2a1]">
+            <p className="mt-1 text-xs text-[#d6d3d1]">{activity.period}</p>
+            <p className="mt-3 text-xs leading-relaxed text-[#d6d3d1]">
               {activity.description}
             </p>
           </article>
