@@ -12,6 +12,8 @@
     margin: 0;
     overflow-x: hidden;
     font-family: Arial, Helvetica, sans-serif;
+    color: #fffaf7;
+    background: #24211e;
     font-synthesis: none;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;

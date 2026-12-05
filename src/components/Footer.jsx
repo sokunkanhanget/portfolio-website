@@ -12,7 +12,7 @@ const navigationLinks = [
 
 export default function Footer() {
   return (
-    <footer className="bg-[#100e0c] px-6 text-[#f5f5f4] md:px-10">
+    <footer className="bg-[#1d1a17] px-6 text-[#fffaf7] md:px-10">
       <div className="mx-auto grid w-full max-w-6xl gap-10 py-8 sm:grid-cols-2 lg:grid-cols-[minmax(0,2fr)_minmax(120px,0.7fr)_minmax(120px,0.7fr)] lg:gap-16 lg:py-10">
         <div>
           <a
@@ -21,7 +21,7 @@ export default function Footer() {
           >
             Sokunkanha Nget
           </a>
-          <p className="mt-2 max-w-md text-sm leading-relaxed text-[#d6d3d1]">
+          <p className="mt-2 max-w-md text-sm leading-relaxed text-[#f1efec]">
             Thank you for taking the time to visit my portfolio. I am always
             interested in learning, exploring new ideas, and collaborating with
             others to build technology solutions. I look forward to connecting
@@ -30,7 +30,7 @@ export default function Footer() {
           <div className="mt-5 flex items-center gap-2">
             <a
               aria-label="LinkedIn profile"
-              className="rounded-sm transition-colors hover:text-[#f0a27c] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3ece2]"
+              className="rounded-sm transition-colors hover:text-[#ffc09e] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3ece2]"
               href="https://www.linkedin.com/in/sokunkanha-nget-767504362"
               rel="noreferrer"
               target="_blank"
@@ -39,7 +39,7 @@ export default function Footer() {
             </a>
             <a
               aria-label="GitHub profile"
-              className="rounded-sm transition-colors hover:text-[#f0a27c] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3ece2]"
+              className="rounded-sm transition-colors hover:text-[#ffc09e] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f3ece2]"
               href="https://github.com/sokunkanhanget"
               rel="noreferrer"
               target="_blank"
@@ -55,7 +55,7 @@ export default function Footer() {
             {navigationLinks.map((link) => (
               <li key={link.href}>
                 <a
-                  className="text-sm text-[#d6d3d1] transition-colors hover:text-[#f5f5f4]"
+                  className="text-sm text-[#f1efec] transition-colors hover:text-[#fffaf7]"
                   href={link.href}
                 >
                   {link.label}
@@ -67,7 +67,7 @@ export default function Footer() {
 
         <div>
           <h2 className="mb-2 text-sm font-semibold">Connect</h2>
-          <ul className="grid gap-1.5 text-sm text-[#d6d3d1]">
+          <ul className="grid gap-1.5 text-sm text-[#f1efec]">
             <li>
               <a
                 className="transition-colors hover:text-white"
@@ -100,7 +100,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="mx-auto w-full max-w-6xl py-3 text-[10px] text-[#a8a29e]">
+      <div className="mx-auto w-full max-w-6xl py-3 text-[10px] text-[#d8d4cf]">
         © {new Date().getFullYear()} Sokunkanha Nget. All rights reserved.
       </div>
     </footer>

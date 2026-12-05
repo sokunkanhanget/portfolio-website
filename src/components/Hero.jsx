@@ -14,10 +14,10 @@ export default function Hero() {
         >
           Hello! I am Sokunkanha
         </h1>
-        <p className="mt-4 text-lg font-medium leading-relaxed text-[#f0a27c] sm:text-xl">
+        <p className="mt-4 text-lg font-medium leading-relaxed text-[#ffc09e] sm:text-xl">
           Computer Science Student - Specializing in Software Engineering
         </p>
-        <p className="mt-5 max-w-xl text-base leading-[1.5] text-[#d6d3d1]">
+        <p className="mt-5 max-w-xl text-base leading-[1.5] text-[#f1efec]">
           I am a Computer Science student specializing in Software Engineering
           at CADT, and I love building useful web experiences. I learn by
           creating projects with others and sharing what I know through
@@ -26,13 +26,13 @@ export default function Hero() {
         </p>
         <div className="mt-9 flex flex-wrap gap-3">
           <a
-            className="inline-flex min-h-11 items-center justify-center rounded-md bg-[#e59a74] px-7 font-semibold text-[#201713] transition-colors hover:bg-[#f0ad8e] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f0ad8e]"
+            className="inline-flex min-h-11 items-center justify-center rounded-md bg-[#efb18e] px-7 font-semibold text-[#201713] transition-colors hover:bg-[#f6bd9f] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f6bd9f]"
             href="#projects"
           >
             View Projects
           </a>
           <a
-            className="inline-flex min-h-11 items-center justify-center rounded-md border-2 border-[#b78669] px-7 font-semibold text-[#f5f5f4] transition-colors hover:bg-[#302923] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f0ad8e]"
+            className="inline-flex min-h-11 items-center justify-center rounded-md border-2 border-[#c39a80] px-7 font-semibold text-[#fffaf7] transition-colors hover:bg-[#403934] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f6bd9f]"
             href="#contact"
           >
             Contact Me

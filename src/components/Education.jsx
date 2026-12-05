@@ -30,16 +30,16 @@ export default function Education() {
       <div className="grid gap-4 md:grid-cols-2">
         {education.map((item) => (
           <article
-            className="overflow-hidden rounded-xl bg-[#25211e] p-6 motion-safe:transition-[transform,box-shadow] motion-safe:duration-300 motion-safe:hover:-translate-y-1 motion-safe:hover:shadow-md"
+            className="overflow-hidden rounded-xl bg-[#34302b] p-6 motion-safe:transition-[transform,box-shadow] motion-safe:duration-300 motion-safe:hover:-translate-y-1 motion-safe:hover:shadow-md"
             key={item.institution}
           >
             <h3 className="font-serif text-xl font-semibold tracking-tight">
               {item.program}
             </h3>
-            <p className="mt-2 text-sm font-medium text-[#e4936f]">
+            <p className="mt-2 text-sm font-medium text-[#ffc09e]">
               {item.institution}
             </p>
-            <p className="mt-4 text-xs text-[#d6d3d1]">
+            <p className="mt-4 text-xs text-[#f1efec]">
               {item.location} <span aria-hidden="true">·</span> {item.period}
             </p>
           </article>

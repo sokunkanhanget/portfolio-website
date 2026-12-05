@@ -27,7 +27,7 @@ const skillSections = [
         skills: ['Git & GitHub', 'Figma (UI/UX)'],
       },
     ],
-    style: 'bg-[#483528] text-[#f5f5f4]',
+    style: 'bg-[#5a4638] text-[#fffaf7]',
   },
   {
     title: 'Soft Skills',
@@ -43,7 +43,7 @@ const skillSections = [
         ],
       },
     ],
-    style: 'bg-[#62432f] text-[#ffd1b6]',
+    style: 'bg-[#765441] text-[#ffe0ca]',
   },
   {
     title: 'Languages',
@@ -53,7 +53,7 @@ const skillSections = [
         skills: ['Khmer (Fluent)', 'English (Fluent)'],
       },
     ],
-    style: 'border-2 border-[#8c7562] text-[#f0e5d7]',
+    style: 'border-2 border-[#a58c79] text-[#f7eddf]',
   },
 ];
 
@@ -81,7 +81,7 @@ export default function Skills() {
               {section.categories.map((category) => (
                 <div className="grid gap-2" key={category.title || section.title}>
                   {category.title && (
-                    <h4 className="text-xs font-medium text-[#d6d3d1] sm:text-sm">
+                    <h4 className="text-xs font-medium text-[#f1efec] sm:text-sm">
                       {category.title}
                     </h4>
                   )}

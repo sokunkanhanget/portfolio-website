@@ -20,7 +20,7 @@ export default function Contact() {
   return (
     <section
       aria-labelledby="contact-title"
-      className="scroll-mt-20 bg-[#211d1a] px-6 py-10 sm:py-12 md:px-10"
+      className="scroll-mt-20 bg-[#302b27] px-6 py-10 sm:py-12 md:px-10"
       id="contact"
     >
       <div className="mx-auto w-full max-w-6xl">
@@ -30,7 +30,7 @@ export default function Contact() {
         >
           Get In Touch
         </h2>
-        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#d6d3d1]">
+        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#f1efec]">
           I am always open to new opportunities, collaborations, and
           conversations.
           <br className="hidden sm:block" /> Feel free to reach out – I would
@@ -40,16 +40,16 @@ export default function Contact() {
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {contactLinks.map((link) => (
             <a
-              className="flex min-h-[72px] flex-col justify-center rounded-xl border border-[#5e4d3e] bg-[#302923] px-5 py-3 transition-colors hover:bg-[#40342b] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f0a27c]"
+              className="flex min-h-[72px] flex-col justify-center rounded-xl border border-[#806b5b] bg-[#403934] px-5 py-3 transition-colors hover:bg-[#50463f] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f6b18e]"
               href={link.href}
               key={link.label}
               rel={link.label === 'Email' ? undefined : 'noreferrer'}
               target={link.label === 'Email' ? undefined : '_blank'}
             >
-              <span className="text-[10px] font-semibold uppercase tracking-wide text-[#e4936f]">
+              <span className="text-[10px] font-semibold uppercase tracking-wide text-[#ffc09e]">
                 {link.label}
               </span>
-              <span className="mt-1 break-all text-xs leading-relaxed text-[#f5f5f4]">
+              <span className="mt-1 break-all text-xs leading-relaxed text-[#fffaf7]">
                 {link.value}
               </span>
             </a>
